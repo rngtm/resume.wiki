@@ -7,7 +7,9 @@
 ### 目次の作成
 TOC Generatorを利用
 
-.github\workflows\toc.yml
+resume.mdが更新されると、自動で目次を作るGitHub Action
+> .github\workflows\toc.yml
+
 ```yml
 on: push
 name: TOC Generator
