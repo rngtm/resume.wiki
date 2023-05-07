@@ -1,8 +1,8 @@
 
 
 ## 参考リンク
-[職務経歴書をGitHubで管理しよう](https://qiita.com/okohs/items/abcad0b4aefa585bc50b)
-
+- [職務経歴書をGitHubで管理しよう](https://qiita.com/okohs/items/abcad0b4aefa585bc50b) <br>
+- [GitBookでWebサイトを作ってGitHub Pagesで公開する方法](https://r-ngtm.hatenablog.com/entry/2020/06/18/193235) <br>
 
 ### 目次の作成
 TOC Generatorを利用
